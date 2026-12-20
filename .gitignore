@@ -84,3 +84,13 @@ CATaskDelayExcerise/obj/project.assets.json
 *.obj
 *.tlog
 *.ilk
+/SubsequenceWeighting/.vs
+/SubsequenceWeighting/SubsequenceWeighting/bin
+/SubsequenceWeighting/SubsequenceWeighting/obj
+/SubsequenceWeighting/SubSequenceWeightUnitTest/bin
+/SubsequenceWeighting/SubSequenceWeightUnitTest/obj
+/ConsoleAppCentos/.vs
+/DijsktraAlgo/.vs
+/PrimalityTest/.vs
+/PrimalityTest/LargePow/Debug
+/PrimalityTest/Factorization/Debug
